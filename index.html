@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div>
+         <h1 id="hello"> Hello World </h1>
+         <p id="message">Welcome to TechCamp </p>
+         <button id="change"> Change Message </button>
+    </div>
+
+    <script>
+         const heading = document.querySelector("#message")
+         heading.textContent = "Welcome to your First react class" 
+
+         const paragraph = document.createElement('p')
+         paragraph.textContent = "A new paragraph"
+         document.body.appendChild(paragraph) 
+
+         paragraph.remove()
+
+         const button = document.querySelector('#change')
+         const hello = document.querySelector("#hello")
+
+         button.addEventListener('click',function(){
+            hello.textContent = "You just clicked the button!!!"
+         })
+    </script>
+</body>
+</html>
